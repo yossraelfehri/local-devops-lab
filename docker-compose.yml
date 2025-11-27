@@ -1,0 +1,69 @@
+services:
+  # Ton application Flask
+  web:
+    build: .
+    image: localhost:5000/sample-service:latest
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+
+  # Registry local pour stocker les images
+  registry:
+    image: registry:2
+    container_name: registry
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
+
+  # Gitea (Git server)
+  gitea:
+    image: gitea/gitea:latest
+    container_name: gitea
+    environment:
+      - USER_UID=1000
+      - USER_GID=1000
+    volumes:
+      - ./gitea/data:/data
+    ports:
+      - "3000:3000"
+      - "222:22"
+    restart: unless-stopped
+
+  # Woodpecker CI server
+  woodpecker-server:
+    image: woodpeckerci/woodpecker-server:latest
+    container_name: woodpecker-server
+    environment:
+      - WOODPECKER_OPEN=true
+      - WOODPECKER_GITEA=true
+      - WOODPECKER_GITEA_URL=http://172.19.48.1:3000
+      - WOODPECKER_ADMIN=devops
+      - WOODPECKER_AGENT_SECRET=mysecret
+      - WOODPECKER_SERVER_ADDR=:8000
+      - WOODPECKER_GRPC_ADDR=:9000
+      - WOODPECKER_HOST=http://172.19.48.1:8000
+      - WOODPECKER_GITEA_CLIENT=548631ba-6c69-4bd5-95bf-185727db195c
+      - WOODPECKER_GITEA_SECRET=gto_725hksunnyzziikabtiwka2ly2oa56cqgtskxtsxl4ndi6n4ps6a
+    ports:
+      - "8000:8000"
+      - "9000:9000"
+    volumes:
+      - ./woodpecker-data:/var/lib/woodpecker
+    depends_on:
+      - gitea
+    restart: unless-stopped
+
+  # Woodpecker CI agent
+  woodpecker-agent:
+    image: woodpeckerci/woodpecker-agent:latest
+    container_name: woodpecker-agent
+    environment:
+      - WOODPECKER_SERVER=woodpecker-server:9000
+      - WOODPECKER_AGENT_SECRET=mysecret
+      - WOODPECKER_GRPC_SECURE=false
+      - WOODPECKER_BACKEND=docker
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    depends_on:
+      - woodpecker-server
+    restart: unless-stopped

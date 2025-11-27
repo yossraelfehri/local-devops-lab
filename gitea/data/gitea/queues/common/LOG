@@ -1,0 +1,133 @@
+=============== Nov 14, 2025 (UTC) ===============
+08:48:07.530000 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+08:48:07.594588 db@open opening
+08:48:07.611069 version@stat F·[] S·0B[] Sc·[]
+08:48:07.631505 db@janitor F·2 G·0
+08:48:07.633392 db@open done T·37.569079ms
+=============== Nov 14, 2025 (UTC) ===============
+10:30:49.111322 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+10:30:49.116614 version@stat F·[] S·0B[] Sc·[]
+10:30:49.116986 db@open opening
+10:30:49.118140 journal@recovery F·1
+10:30:49.118327 journal@recovery recovering @1
+10:30:49.123102 memdb@flush created L0@2 N·38 S·844B "act..igh,v28":"web..low,v19"
+10:30:49.124907 version@stat F·[1] S·844B[844B] Sc·[0.25]
+10:30:49.149149 db@janitor F·3 G·0
+10:30:49.149544 db@open done T·32.293846ms
+=============== Nov 17, 2025 (UTC) ===============
+18:53:36.389951 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+18:53:36.428961 version@stat F·[1] S·844B[844B] Sc·[0.25]
+18:53:36.429469 db@open opening
+18:53:36.431867 journal@recovery F·1
+18:53:36.432208 journal@recovery recovering @3
+18:53:36.438366 version@stat F·[1] S·844B[844B] Sc·[0.25]
+18:53:36.516802 db@janitor F·3 G·0
+18:53:36.517085 db@open done T·87.478546ms
+=============== Nov 19, 2025 (UTC) ===============
+18:32:41.669147 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+18:32:42.053654 version@stat F·[1] S·844B[844B] Sc·[0.25]
+18:32:42.060989 db@open opening
+18:32:42.077835 journal@recovery F·1
+18:32:42.080438 journal@recovery recovering @5
+18:32:42.137008 version@stat F·[1] S·844B[844B] Sc·[0.25]
+18:32:42.547864 db@janitor F·3 G·0
+18:32:42.550113 db@open done T·487.266746ms
+=============== Nov 20, 2025 (UTC) ===============
+16:30:08.072974 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+16:30:08.225586 version@stat F·[1] S·844B[844B] Sc·[0.25]
+16:30:08.232778 db@open opening
+16:30:08.251687 journal@recovery F·1
+16:30:08.277799 journal@recovery recovering @7
+16:30:08.309913 version@stat F·[1] S·844B[844B] Sc·[0.25]
+16:30:08.579147 db@janitor F·3 G·0
+16:30:08.581305 db@open done T·346.378767ms
+=============== Nov 27, 2025 (UTC) ===============
+19:01:13.971465 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+19:01:13.984308 CURRENT: missing target file: MANIFEST-000010
+19:01:14.001246 CURRENT.bak: missing target file: MANIFEST-000008
+19:01:14.028767 db@open opening
+19:01:14.034824 version@stat F·[] S·0B[] Sc·[]
+19:01:14.041875 db@janitor F·2 G·0
+19:01:14.042123 db@open done T·13.101153ms
+=============== Nov 27, 2025 (UTC) ===============
+19:04:48.264881 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+19:04:48.270547 version@stat F·[] S·0B[] Sc·[]
+19:04:48.271111 db@open opening
+19:04:48.272743 journal@recovery F·1
+19:04:48.272976 journal@recovery recovering @1
+19:04:48.282618 memdb@flush created L0@2 N·28 S·574B "act..igh,v28":"web..low,v19"
+19:04:48.285122 version@stat F·[1] S·574B[574B] Sc·[0.25]
+19:04:48.318437 db@janitor F·3 G·0
+19:04:48.318731 db@open done T·47.397822ms
+=============== Nov 27, 2025 (UTC) ===============
+19:11:22.010839 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+19:11:22.021358 version@stat F·[1] S·574B[574B] Sc·[0.25]
+19:11:22.022070 db@open opening
+19:11:22.024322 journal@recovery F·1
+19:11:22.024902 journal@recovery recovering @3
+19:11:22.030202 version@stat F·[1] S·574B[574B] Sc·[0.25]
+19:11:22.068719 db@janitor F·3 G·0
+19:11:22.069065 db@open done T·46.712374ms
+=============== Nov 27, 2025 (UTC) ===============
+19:14:15.753862 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+19:14:15.765745 version@stat F·[1] S·574B[574B] Sc·[0.25]
+19:14:15.767111 db@open opening
+19:14:15.770361 journal@recovery F·1
+19:14:15.770771 journal@recovery recovering @5
+19:14:15.776619 version@stat F·[1] S·574B[574B] Sc·[0.25]
+19:14:15.813563 db@janitor F·3 G·0
+19:14:15.814077 db@open done T·46.402341ms
+=============== Nov 27, 2025 (UTC) ===============
+19:17:19.572309 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+19:17:19.579033 version@stat F·[1] S·574B[574B] Sc·[0.25]
+19:17:19.579605 db@open opening
+19:17:19.582534 journal@recovery F·1
+19:17:19.585904 journal@recovery recovering @7
+19:17:19.590027 version@stat F·[1] S·574B[574B] Sc·[0.25]
+19:17:19.638253 db@janitor F·3 G·0
+19:17:19.639212 db@open done T·59.241207ms
+=============== Nov 27, 2025 (UTC) ===============
+19:19:55.459789 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+19:19:55.468410 version@stat F·[1] S·574B[574B] Sc·[0.25]
+19:19:55.468982 db@open opening
+19:19:55.470662 journal@recovery F·1
+19:19:55.470958 journal@recovery recovering @9
+19:19:55.474883 version@stat F·[1] S·574B[574B] Sc·[0.25]
+19:19:55.523285 db@janitor F·3 G·0
+19:19:55.523618 db@open done T·54.43719ms
+=============== Nov 27, 2025 (UTC) ===============
+19:25:19.280785 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+19:25:19.289275 version@stat F·[1] S·574B[574B] Sc·[0.25]
+19:25:19.289813 db@open opening
+19:25:19.291339 journal@recovery F·1
+19:25:19.291871 journal@recovery recovering @11
+19:25:19.299028 version@stat F·[1] S·574B[574B] Sc·[0.25]
+19:25:19.364060 db@janitor F·3 G·0
+19:25:19.364559 db@open done T·74.514087ms
+=============== Nov 27, 2025 (UTC) ===============
+19:25:49.733241 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+19:25:49.744479 version@stat F·[1] S·574B[574B] Sc·[0.25]
+19:25:49.745470 db@open opening
+19:25:49.747549 journal@recovery F·1
+19:25:49.748154 journal@recovery recovering @13
+19:25:49.754420 version@stat F·[1] S·574B[574B] Sc·[0.25]
+19:25:49.802648 db@janitor F·3 G·0
+19:25:49.803306 db@open done T·57.375609ms
+=============== Nov 27, 2025 (UTC) ===============
+19:42:13.630048 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+19:42:13.638641 version@stat F·[1] S·574B[574B] Sc·[0.25]
+19:42:13.639662 db@open opening
+19:42:13.642084 journal@recovery F·1
+19:42:13.642850 journal@recovery recovering @15
+19:42:13.648262 version@stat F·[1] S·574B[574B] Sc·[0.25]
+19:42:13.714300 db@janitor F·3 G·0
+19:42:13.714567 db@open done T·74.590571ms
+=============== Nov 27, 2025 (UTC) ===============
+19:44:09.828719 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+19:44:09.838328 version@stat F·[1] S·574B[574B] Sc·[0.25]
+19:44:09.838938 db@open opening
+19:44:09.840781 journal@recovery F·1
+19:44:09.841129 journal@recovery recovering @17
+19:44:09.846671 version@stat F·[1] S·574B[574B] Sc·[0.25]
+19:44:09.881343 db@janitor F·3 G·0
+19:44:09.881766 db@open done T·42.593973ms
