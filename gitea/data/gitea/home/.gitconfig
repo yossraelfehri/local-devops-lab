@@ -20,3 +20,4 @@
 [uploadpack]
 	allowfilter = true
 	allowAnySHA1InWant = true
+

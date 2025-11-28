@@ -2,15 +2,10 @@ pipeline:
   build:
     image: docker:24.0
     commands:
-      - docker build -t 172.19.48.1:5000/sample-service:${CI_COMMIT_SHA} .
-      - docker push 172.19.48.1:5000/sample-service:${CI_COMMIT_SHA}
-    volumes:
-      - /var/run/docker.sock:/var/run/docker.sock
-
+      - docker build -t localhost:5000/sample-service:${CI_COMMIT_SHA} .
+      - docker push localhost:5000/sample-service:${CI_COMMIT_SHA}
   deploy:
     image: docker/compose:1.29.2
     commands:
-      - docker pull 172.19.48.1:5000/sample-service:${CI_COMMIT_SHA}
-      - docker tag 172.19.48.1:5000/sample-service:${CI_COMMIT_SHA} 172.19.48.1:5000/sample-service:latest
-    volumes:
-      - /var/run/docker.sock:/var/run/docker.sock
+      - docker pull localhost:5000/sample-service:${CI_COMMIT_SHA}
+      - docker compose -f app/docker-compose.yml up -d
